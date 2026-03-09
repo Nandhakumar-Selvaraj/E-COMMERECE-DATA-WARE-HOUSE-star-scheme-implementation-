@@ -1,0 +1,459 @@
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- E-COMMERECE DATA WARE HOUSE(STAR SCHEME IMPLEMENTATION)
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+create database parcel_app;
+use parcel_app;
+drop database parcel_app;
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TABLE:1-CUSTOMERS DETAILS->DIM-1
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+create table customers_details(customer_key int primary key,
+                                customer_id int,
+                                customer_name varchar(100),
+                                customer_email varchar(100),
+                                customer_city varchar(50),
+                                customer_country varchar(50));
+drop table customers_details;
+
+insert into customers_details()
+values(1,6001,"ALAGUVEL","alaguv@gmail.com","TUTICORIN","INDIA"),
+	  (2,6002,"ARSHINI","ars123@gmail.com","KANNYAKUMARI","INDIA"),
+      (3,6003,"ANITHA","anitha02@gmail.com","TENKASI","INDIA"),
+      (4,6004,"BALA MURUGAN","bala07@gmail.com","RAMANATHAPURAM","INDIA"),
+      (5,6005,"JANANI","janani234@gmail.com","RAMANATHAPURAM","INDIA"),
+      (6,6010,"HARINI","harini200@gmail.com","KERALA","INDIA"),
+      (7,6011,"GOKILA","gokila34@gmail.com","TENKASI","INDIA"),
+      (8,6021,"MANO","mano24@gmail.com","TUTICORIN","INDIA"),
+      (9,6018,"PRIYA","priya2@gmail.com","RAMANATHAPURAM","INDIA"),
+      (10,6023,"RAMJI","ramji89@gmail.com","TUTICORIN","INDIA"),
+      (11,6028,"SALAMON","salo123@gmail.com","TENKASI","INDIA"),
+      (12,6030,"SANTHIYA","santhiya24@gmail.com","TENKASI","INDIA"),
+      (13,6031,"KAVI KUMAR","kavi54@gmail.com","RAMANATHAPURAM","INDIA"),
+      (14,6032,"RAVI SHANKAR","ravi2587@gmail.com","VIRUDHUNAGAR","INDIA"),
+      (15,6033,"SRINITHI","srinith35@gmail.com","TIRUNELVELI","INDIA"),
+      (16,6034,"VASAN","vasan23@gmail.com","THANJAVUR","INDIA"),
+      (17,6035,"VIGNESH","vicky05@gmail.com","MADURAI","INDIA"),
+      (18,6036,"MAHARAJAN","maha34@gmail.com","THIRUNELVELI","INDIA"),
+      (19,6040,"PRAVEEN","praveen21@gmail.com","RAMANATHAPURAM","INDIA"),
+      (20,6041,"ISSAC","issac21@gmail.com","TUTICORIN","INDIA"),
+		(21,6042,'RAJESH','rajesh@gmail.com','MADURAI','INDIA'),
+		(22,6043,'SURESH','suresh@gmail.com','CHENNAI','INDIA'),
+		(23,6044,'KARTHIK','karthik@gmail.com','COIMBATORE','INDIA'),
+		(24,6045,'DIVYA','divya@gmail.com','SALEM','INDIA'),
+		(25,6046,'NAVEEN','naveen@gmail.com','TRICHY','INDIA'),
+		(26,6047,'DEEPA','deepa@gmail.com','ERODE','INDIA'),
+		(27,6048,'GANESH','ganesh@gmail.com','VELLORE','INDIA'),
+		(28,6049,'ARUN','arun@gmail.com','MADURAI','INDIA'),
+		(29,6050,'SNEHA','sneha@gmail.com','TIRUNELVELI','INDIA'),
+		(30,6051,'ANAND','anand@gmail.com','CHENNAI','INDIA'),
+		(31,6052,'KUMAR','kumar@gmail.com','COIMBATORE','INDIA'),
+		(32,6053,'MEENA','meena@gmail.com','TRICHY','INDIA'),
+		(33,6054,'LATHA','latha@gmail.com','SALEM','INDIA'),
+		(34,6055,'PRASAD','prasad@gmail.com','MADURAI','INDIA'),
+		(35,6056,'VISHNU','vishnu@gmail.com','ERODE','INDIA'),
+		(36,6057,'ARJUN','arjun@gmail.com','VELLORE','INDIA'),
+		(37,6058,'MONIKA','monika@gmail.com','CHENNAI','INDIA'),
+		(38,6059,'SANJAY','sanjay@gmail.com','TRICHY','INDIA'),
+		(39,6060,'NITHYA','nithya@gmail.com','MADURAI','INDIA'),
+		(40,6061,'ROHIT','rohit@gmail.com','COIMBATORE','INDIA'),
+		(41,6062,'KIRAN','kiran@gmail.com','CHENNAI','INDIA'),
+		(42,6063,'VARUN','varun@gmail.com','MADURAI','INDIA'),
+		(43,6064,'POOJA','pooja@gmail.com','SALEM','INDIA'),
+		(44,6065,'RESHMA','reshma@gmail.com','TRICHY','INDIA'),
+		(45,6066,'SATHISH','sathish@gmail.com','VELLORE','INDIA'),
+		(46,6067,'KALAI','kalai@gmail.com','ERODE','INDIA'),
+		(47,6068,'VIJAY','vijay@gmail.com','COIMBATORE','INDIA'),
+		(48,6069,'KANNAN','kannan@gmail.com','TUTICORIN','INDIA'),
+		(49,6070,'RAMYA','ramya@gmail.com','MADURAI','INDIA'),
+		(50,6071,'PRITHVI','prithvi@gmail.com','CHENNAI','INDIA'),
+		(51,6072,'HARISH','harish@gmail.com','SALEM','INDIA'),
+		(52,6073,'SINDHU','sindhu@gmail.com','TRICHY','INDIA'),
+		(53,6074,'ASHWIN','ashwin@gmail.com','ERODE','INDIA'),
+		(54,6075,'GOWTHAM','gowtham@gmail.com','VELLORE','INDIA'),
+		(55,6076,'KEERTHI','keerthi@gmail.com','COIMBATORE','INDIA'),
+		(56,6077,'MURALI','murali@gmail.com','MADURAI','INDIA'),
+		(57,6078,'PRIYANKA','priyanka@gmail.com','CHENNAI','INDIA'),
+		(58,6079,'ARAVIND','aravind@gmail.com','SALEM','INDIA'),
+		(59,6080,'KAVYA','kavya@gmail.com','TRICHY','INDIA'),
+		(60,6081,'SARAN','saran@gmail.com','ERODE','INDIA');
+select*from customers_details;   
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TABLE:2-PRODUCTS DETAILS->DIM-2
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+create table products_detail(product_key int primary key,product_id int,
+                             product_name varchar(100),category varchar(50),
+                             product_brand varchar(50));
+drop table products_detail;
+insert into products_detail()
+values(1,102,"LAPTOP","ELECTRONICS","ACER"),
+	  (2,104,"MOBILE","ELECTRONICS","SAMSUNG"),
+      (3,106,"SMART TV","ELECTRONICS","HAIER"),
+      (4,108,"CRICKET BAT","SPORTS EQUIPMENT","MRF"),
+      (5,110,"EARINGS","JEWELS","KHAZHANA"),
+      (6,112,"SHAMPOO","HAIR CARE","HIMALAYAN"),
+      (7,114,"SAREE","SILKS","BANARAS"),
+      (8,104,"MOBILE","ELECTRONICS","VIVO"),
+      (9,116,"EAR BUDS","GADJETS","BOAT"),
+      (10,118,"SMART WATCH","GADJETS","APPLE"),
+      (11,106,"SMART TV","ELECTRONICS","SONY"),
+      (12,102,"LAPTOP","ELECTRONICS","DELL"),
+      (13,120,"TRAVEL BAG","ACCESORIES","ROSHAN"),
+      (14,116,"EAR BUDS","GADJETS","APPLE"),
+      (15,122,"FACE WASH","SKIN CARE","PONDS"),
+      (16,124,"RING","JEWELS","MALABAR"),
+	  (17,104,"MOBILE","ELECTRONICS","REDMI"),
+      (18,102,"LAPTOP","ELECTRONICS","HP"),
+	  (19,118,"SMART WATCH","GADJETS","ONE PLUS"),
+	  (20,122,"FACE WASH","SKIN CARE","NIVIA"),
+        (21,130,'HEADPHONES','GADGETS','SONY'),
+		(22,131,'TABLET','ELECTRONICS','LENOVO'),
+		(23,132,'POWER BANK','GADGETS','MI'),
+		(24,133,'CAMERA','ELECTRONICS','CANON'),
+		(25,134,'SHOES','FASHION','NIKE'),
+		(26,135,'WATCH','FASHION','FOSSIL'),
+		(27,136,'LIPSTICK','COSMETICS','LAKME'),
+		(28,137,'PERFUME','COSMETICS','FOGG'),
+		(29,138,'BACKPACK','ACCESORIES','WILDCRAFT'),
+		(30,139,'SUNGLASSES','ACCESORIES','RAYBAN'),
+		(31,140,'TRIMMER','GROOMING','PHILIPS'),
+		(32,141,'HAIR DRYER','GROOMING','NOVA'),
+		(33,142,'MICROWAVE','HOME APPLIANCE','LG'),
+		(34,143,'REFRIGERATOR','HOME APPLIANCE','SAMSUNG'),
+		(35,144,'INDUCTION STOVE','HOME APPLIANCE','PRESTIGE'),
+		(36,145,'SPEAKER','GADGETS','JBL'),
+		(37,146,'KEYBOARD','COMPUTER ACCESSORY','LOGITECH'),
+		(38,147,'MOUSE','COMPUTER ACCESSORY','HP'),
+		(39,148,'PRINTER','ELECTRONICS','EPSON'),
+		(40,149,'MONITOR','ELECTRONICS','DELL'),
+		(41,150,'BLUETOOTH SPEAKER','GADGETS','BOAT'),
+		(42,151,'LAPTOP BAG','ACCESSORIES','HP'),
+		(43,152,'GAMING MOUSE','COMPUTER ACCESSORY','LOGITECH'),
+		(44,153,'KEYBOARD','COMPUTER ACCESSORY','DELL'),
+		(45,154,'WEBCAM','ELECTRONICS','LOGITECH'),
+		(46,155,'SMART BULB','HOME APPLIANCE','PHILIPS'),
+		(47,156,'AIR FRYER','HOME APPLIANCE','PHILIPS'),
+		(48,157,'MIXER GRINDER','HOME APPLIANCE','PRESTIGE'),
+		(49,158,'WATER BOTTLE','ACCESSORIES','MILTON'),
+		(50,159,'GYM BAG','SPORTS','NIKE'),
+		(51,160,'CRICKET BALL','SPORTS','SG'),
+		(52,161,'FOOTBALL','SPORTS','NIVIA'),
+		(53,162,'BASKETBALL','SPORTS','COSCO'),
+		(54,163,'HAIR STRAIGHTENER','GROOMING','NOVA'),
+		(55,164,'SHAVING KIT','GROOMING','PHILIPS'),
+		(56,165,'FACE SERUM','SKIN CARE','LOREAL'),
+		(57,166,'BODY LOTION','SKIN CARE','NIVEA'),
+		(58,167,'MAKEUP KIT','COSMETICS','LAKME'),
+		(59,168,'HAND BAG','FASHION','GUCCI'),
+		(60,169,'BELT','FASHION','PUMA');
+select*from products_detail;
+
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TABLE:3-DATE->DIM-3
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+create table date_details(date_key int primary key,full_date date,day varchar(20),
+						  month varchar(20),year int);
+drop table date_details;
+insert into date_details()
+values(1,'2026-01-21',"FRIDAY","JANUARY",2026),
+      (2,'2026-01-14',"WEDNESDAY","JANUARY",2026),
+      (3,'2026-01-22',"THURSDAY","JANUARY",2026),
+      (4,'2026-02-03',"TUESDAY","FEBURARY",2026),
+      (5,'2026-02-11',"WEDNESDAY","FEBURARY",2026),
+      (6,'2026-02-20',"FRIDAY","FEBURARY",2026),
+      (7,'2026-02-28',"SATURDAY","FEBURARY",2026),
+      (8,'2026-03-01',"SUNDAY","MARCH",2026),
+      (9,'2026-03-21',"SATURDAY","MARCH",2026),
+      (10,'2026-01-14',"WEDNESDAY","JANUARY",2026),
+      (11,'2026-01-22',"THURSDAY","JANUARY",2026),
+      (12,'2026-03-01',"SUNDAY","MARCH",2026),
+      (13,'2026-02-20',"FRIDAY","FEBURARY",2026),
+      (14,'2026-03-21',"SATURDAY","MARCH",2026),
+      (15,'2026-03-01',"SUNDAY","MARCH",2026),
+      (16,'2026-01-05',"MONDAY","JANUARY",2026),
+      (17,'2026-03-01',"SUNDAY","MARCH",2026),
+      (18,'2026-01-22',"THURSDAY","JANUARY",2026),
+      (19,'2026-01-14',"WEDNESDAY","JANUARY",2026),
+      (20,'2026-01-29',"THURSDAY","JANUARY",2026),
+		(21,'2026-04-01','WEDNESDAY','APRIL',2026),
+		(22,'2026-04-05','SUNDAY','APRIL',2026),
+		(23,'2026-04-10','FRIDAY','APRIL',2026),
+		(24,'2026-04-15','WEDNESDAY','APRIL',2026),
+		(25,'2026-04-20','MONDAY','APRIL',2026),
+		(26,'2026-04-25','SATURDAY','APRIL',2026),
+		(27,'2026-05-01','FRIDAY','MAY',2026),
+		(28,'2026-05-05','TUESDAY','MAY',2026),
+		(29,'2026-05-10','SUNDAY','MAY',2026),
+		(30,'2026-05-15','FRIDAY','MAY',2026),
+		(31,'2026-05-20','WEDNESDAY','MAY',2026),
+		(32,'2026-05-25','MONDAY','MAY',2026),
+		(33,'2026-06-01','MONDAY','JUNE',2026),
+		(34,'2026-06-05','FRIDAY','JUNE',2026),
+		(35,'2026-06-10','WEDNESDAY','JUNE',2026),
+		(36,'2026-06-15','MONDAY','JUNE',2026),
+		(37,'2026-06-20','SATURDAY','JUNE',2026),
+		(38,'2026-06-25','THURSDAY','JUNE',2026),
+		(39,'2026-07-01','WEDNESDAY','JULY',2026),
+		(40,'2026-07-05','SUNDAY','JULY',2026),
+		(41,'2026-07-10','FRIDAY','JULY',2026),
+		(42,'2026-07-15','WEDNESDAY','JULY',2026),
+		(43,'2026-07-20','MONDAY','JULY',2026),
+		(44,'2026-07-25','SATURDAY','JULY',2026),
+		(45,'2026-08-01','SATURDAY','AUGUST',2026),
+		(46,'2026-08-05','WEDNESDAY','AUGUST',2026),
+		(47,'2026-08-10','MONDAY','AUGUST',2026),
+		(48,'2026-08-15','SATURDAY','AUGUST',2026),
+		(49,'2026-08-20','THURSDAY','AUGUST',2026),
+		(50,'2026-08-25','TUESDAY','AUGUST',2026),
+		(51,'2026-09-01','TUESDAY','SEPTEMBER',2026),
+		(52,'2026-09-05','SATURDAY','SEPTEMBER',2026),
+		(53,'2026-09-10','THURSDAY','SEPTEMBER',2026),
+		(54,'2026-09-15','TUESDAY','SEPTEMBER',2026),
+		(55,'2026-09-20','SUNDAY','SEPTEMBER',2026),
+		(56,'2026-09-25','FRIDAY','SEPTEMBER',2026),
+		(57,'2026-10-01','THURSDAY','OCTOBER',2026),
+		(58,'2026-10-05','MONDAY','OCTOBER',2026),
+		(59,'2026-10-10','SATURDAY','OCTOBER',2026),
+		(60,'2026-10-15','THURSDAY','OCTOBER',2026);
+select*from date_details;
+      
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TABLE:4-ORDERS_DETAILS->DIM-4
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+
+create table orders_details(order_key int primary key,order_id int,payment_mode varchar(50),
+							shipping_type varchar(50));
+
+drop table orders_details;
+insert into orders_details()
+values(1, 1001, "CREDIT CARD", "EXPRESS"),
+      (2, 1002, "DEBIT CARD","STANDARD"),
+	  (3, 1003, "UPI", "EXPRESS"),
+	  (4, 1004, "CASH ON DELIVARY", "STANDARD"),
+	  (5, 1005, "DEBIT CARD", "EXPRESS"),
+	  (6, 1006, "UPI", "STANDARD"),
+	  (7, 1007, "CREDIT CARD", "EXPRESS"),
+	  (8, 1008, "DEBIT CARD", "STANDARD"),
+	  (9, 1009, "CASH ON DELIVARY","STANDARD"),
+	  (10,1010, "UPI", "STANDARD"),
+      (11,1011,"CASH ON DELIVARY","STANDARD"),
+      (12,1012,"DEBIT CARD","EXPRESS"),
+      (13,1013,"UPI","STANDARD"),
+      (14,1014,"CASH ON DELIVARY","STANDARD"),
+      (15,1015,"CREDIT CARD","EXPRESS"),
+      (16,1016,"CREDIT CARD","EXPRESS"),
+      (17,1017,"UPI","STANDARD"),
+      (18,1018,"NET BANKING","EXPRESS"),
+      (19,1019,"DEBIT CARD","STANDARD"),
+      (20,1020,"NET BANKING","EXPRESS"),
+		(21,1021,'UPI','STANDARD'),
+		(22,1022,'CREDIT CARD','EXPRESS'),
+		(23,1023,'DEBIT CARD','STANDARD'),
+		(24,1024,'NET BANKING','EXPRESS'),
+		(25,1025,'UPI','STANDARD'),
+		(26,1026,'CASH ON DELIVERY','STANDARD'),
+		(27,1027,'CREDIT CARD','EXPRESS'),
+		(28,1028,'UPI','STANDARD'),
+		(29,1029,'DEBIT CARD','EXPRESS'),
+		(30,1030,'NET BANKING','STANDARD'),
+		(31,1031,'UPI','STANDARD'),
+		(32,1032,'CREDIT CARD','EXPRESS'),
+		(33,1033,'DEBIT CARD','STANDARD'),
+		(34,1034,'UPI','STANDARD'),
+		(35,1035,'CASH ON DELIVERY','STANDARD'),
+		(36,1036,'NET BANKING','EXPRESS'),
+		(37,1037,'UPI','STANDARD'),
+		(38,1038,'CREDIT CARD','EXPRESS'),
+		(39,1039,'DEBIT CARD','STANDARD'),
+		(40,1040,'UPI','STANDARD'),
+		(41,1041,'UPI','STANDARD'),
+		(42,1042,'CREDIT CARD','EXPRESS'),
+		(43,1043,'DEBIT CARD','STANDARD'),
+		(44,1044,'NET BANKING','EXPRESS'),
+		(45,1045,'UPI','STANDARD'),
+		(46,1046,'CASH ON DELIVERY','STANDARD'),
+		(47,1047,'UPI','EXPRESS'),
+		(48,1048,'CREDIT CARD','STANDARD'),
+		(49,1049,'DEBIT CARD','EXPRESS'),
+		(50,1050,'NET BANKING','STANDARD'),
+		(51,1051,'UPI','STANDARD'),
+		(52,1052,'CREDIT CARD','EXPRESS'),
+		(53,1053,'DEBIT CARD','STANDARD'),
+		(54,1054,'UPI','STANDARD'),
+		(55,1055,'CASH ON DELIVERY','STANDARD'),
+		(56,1056,'NET BANKING','EXPRESS'),
+		(57,1057,'UPI','STANDARD'),
+		(58,1058,'CREDIT CARD','EXPRESS'),
+		(59,1059,'DEBIT CARD','STANDARD'),
+		(60,1060,'UPI','STANDARD');
+select*from orders_details;
+      
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TABLE:5-SALES_DETAILS->FACT TABLE
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+create table sales_details(sales_key int primary key,customer_key int,product_key int,date_key int,order_key int,
+                           quantity int, sales_amount decimal(10,2),discount decimal(10,2),
+                           foreign key(customer_key) references customers_details(customer_key),
+                           foreign key(product_key) references products_detail(product_key),
+                           foreign key(date_key) references date_details(date_key),
+                           foreign key(order_key) references orders_details(order_key));
+drop table sales_details;
+
+insert into sales_details()
+values(1,1,1,1,1,1,75000,3000),
+	  (2,2,2,2,2,1,70000,5000),
+      (3,3,3,3,3,1,35000,2000),
+      (4,4,4,4,4,3,4500,500),
+      (5,5,5,5,5,4,7800,200),
+      (6,6,6,6,6,2,1200,300),
+      (7,7,7,7,7,5,10000,1000),
+      (8,8,8,8,8,1,25000,1500),
+      (9,9,9,9,9,1,5000,250),
+      (10,10,10,10,10,1,14999,499),
+      (11,11,11,11,11,1,80000,5000),
+      (12,12,12,12,12,1,82000,3000),
+      (13,13,13,13,13,2,8000,2000),
+      (14,14,14,14,14,1,20000,2000),
+      (15,15,15,15,15,4,1999,999),
+      (16,16,16,16,16,2,1500,700),
+      (17,17,17,17,17,1,25000,899),
+      (18,18,18,18,18,1,90000,2000),
+      (19,19,19,19,19,1,12000,1000),
+      (20,20,20,20,20,3,800,200),
+		(21,21,21,21,21,1,2000,200),
+		(22,22,22,22,22,2,30000,2000),
+		(23,23,23,23,23,1,1500,100),
+		(24,24,24,24,24,1,45000,3000),
+		(25,25,25,25,25,2,6000,500),
+		(26,26,26,26,26,1,7000,500),
+		(27,27,27,27,27,1,800,50),
+		(28,28,28,28,28,2,3000,200),
+		(29,29,29,29,29,1,2500,150),
+		(30,30,30,30,30,1,5000,300),
+		(31,31,31,31,31,1,1800,100),
+		(32,32,32,32,32,1,2200,150),
+		(33,33,33,33,33,1,35000,2000),
+		(34,34,34,34,34,1,60000,5000),
+		(35,35,35,35,35,2,4000,200),
+		(36,36,36,36,36,1,7000,400),
+		(37,37,37,37,37,1,3000,100),
+		(38,38,38,38,38,2,1500,100),
+		(39,39,39,39,39,1,12000,800),
+		(40,40,40,40,40,1,25000,1500),
+		(41,41,41,41,41,1,2500,200),
+		(42,42,42,42,42,2,3500,300),
+		(43,43,43,43,43,1,1800,100),
+		(44,44,44,44,44,1,2200,150),
+		(45,45,45,45,45,1,5000,400),
+		(46,46,46,46,46,2,7000,500),
+		(47,47,47,47,47,1,3000,200),
+		(48,48,48,48,48,1,1500,100),
+		(49,49,49,49,49,1,900,50),
+		(50,50,50,50,50,1,4000,300),
+		(51,51,51,51,51,1,800,50),
+		(52,52,52,52,52,1,1200,100),
+		(53,53,53,53,53,2,3500,200),
+		(54,54,54,54,54,1,2500,200),
+		(55,55,55,55,55,1,1500,100),
+		(56,56,56,56,56,1,1800,150),
+		(57,57,57,57,57,1,2200,200),
+		(58,58,58,58,58,1,2600,200),
+		(59,59,59,59,59,1,3000,250),
+		(60,60,60,60,60,1,3500,300);
+select*from sales_details;
+select
+c.customer_id,
+c.customer_name,
+c.customer_email,
+c.customer_city,
+c.customer_country,
+p.product_id,
+p.product_name,
+p.category,
+p.product_brand,
+d.full_date,
+d.day,
+d.month,
+d.year,
+o.order_id,
+o.payment_mode,
+o.shipping_type,
+f.quantity,
+f.sales_amount,
+f.discount
+from sales_details f
+join customers_details c
+on f.customer_key=c.customer_key
+join products_detail p
+on f.product_key=p.product_key
+join date_details d
+on f.date_key=d.date_key
+join orders_details o
+on f.order_key=o.order_key;
+
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TRANSCATION
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+start transaction;
+ update customers_details set customer_name ="ANU"
+where customer_key =11;
+update products_detail set product_brand ="BOAT"
+where product_key = 9;
+update date_details set month="MAY"
+where date_key = 6;
+update orders_details set shipping_key="STANDARD"
+where order_key= 7;
+update sales_details set quantity=4
+where sales_key=7;
+
+rollback;
+commit;
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- DELETE COLUMN
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+ delete from customers_details 
+where customer_name="ALAGUVEL";
+delete from products_detail
+where product_key=2;
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- ALTER TABLE
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+alter table customers_details
+add customer_phone varchar(15);
+alter table customers_details
+drop column customer_phone;
+
+
+
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TOTAL SALES REVENUE
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+select sum(sales_amount)as total_revenue
+from sales_details;
+
+
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- REVENUE BY PRODUCT CATEGORY
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+select p.category,sum(f.sales_amount)as revenue_from_category_wise
+from sales_details f
+join products_detail p on f.product_key=p.product_key
+group by p.category;
+
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- MONTHLY SALES REPORT
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+select d.year,d.month,sum(f.sales_amount)as month_wise_sales
+from sales_details f
+join date_details d on f.date_key=d.date_key
+group by d.year,d.month;
+
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+               -- TOP CUSTOMERS BY SPENDING
+-- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
+select c.customer_name,sum(f.sales_amount)as total_spends
+from sales_details f
+join customers_details c on f.customer_key=c.customer_key
+group by c.customer_name
+order by total_spends desc;
+
+set sql_safe_updates=0;
