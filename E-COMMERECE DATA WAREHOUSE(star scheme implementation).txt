@@ -1,5 +1,5 @@
 -- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
-               -- E-COMMERECE DATA WARE HOUSE(STAR SCHEME IMPLEMENTATION)
+               -- E-COMMERECE DATA WARE HOUSE(STAR SCHEMA IMPLEMENTATION)
 -- --.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--.--
 create database parcel_app;
 use parcel_app;
